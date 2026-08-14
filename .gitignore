@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+
+# TDLib session database — contains auth tokens, PROTECT THIS
+data/
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Secrets — never commit
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
